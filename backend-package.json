@@ -1,0 +1,25 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Tedis Backend - Encore Framework",
+  "main": "encore.app.ts",
+  "scripts": {
+    "dev": "encore run",
+    "build": "encore build",
+    "test": "encore test",
+    "lint": "eslint . --ext .ts,.tsx --report-unused-disable-directives --max-warnings 0"
+  },
+  "dependencies": {
+    "encore.dev": "^1.25.0",
+    "redis": "^4.6.8",
+    "node-ssh": "^13.1.0",
+    "bull": "^4.11.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.5.0",
+    "eslint": "^8.45.0",
+    "@typescript-eslint/eslint-plugin": "^6.0.0",
+    "@typescript-eslint/parser": "^6.0.0",
+    "typescript": "^5.0.0"
+  }
+}

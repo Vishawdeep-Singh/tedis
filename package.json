@@ -1,0 +1,31 @@
+{
+  "name": "tedis",
+  "version": "1.0.0",
+  "description": "Redis Queue Monitoring GUI - Turbo Monorepo",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\"",
+    "backend:dev": "turbo dev --filter=backend",
+    "frontend:dev": "turbo dev --filter=frontend",
+    "backend:build": "turbo build --filter=backend",
+    "frontend:build": "turbo build --filter=frontend",
+    "install:all": "npm install && cd apps/backend && npm install && cd ../frontend && npm install"
+  },
+  "devDependencies": {
+    "@turbo/gen": "^1.10.7",
+    "prettier": "^3.0.0",
+    "turbo": "^1.10.7",
+    "typescript": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "packageManager": "npm@8.0.0",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
